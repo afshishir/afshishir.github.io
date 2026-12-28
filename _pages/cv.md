@@ -41,16 +41,16 @@ August 2026 - Present
 ---
 ## Publications
 
-### **Online Sequential Extreme Learning Machine with Forgetting Factor and PCA-based Initial Weight Initialization for Time Series Forecasting**    
-COMPAS 2026 | IEEE 3rd International Conference on Computing, Applications and Systems
+### **[Online Sequential Extreme Learning Machine with Forgetting Factor and PCA-based Initial Weight Initialization for Time Series Forecasting](https://ieeexplore.ieee.org/document/11834216/)**
+COMPAS 2026 | IEEE 3rd International Conference on Computing, Applications and Systems · [DOI: 10.1109/COMPAS72317.2026.11834216](https://doi.org/10.1109/COMPAS72317.2026.11834216)
 - Proposed an online sequential extreme learning machine that combines a forgetting factor with PCA-based initial weight initialization for time series forecasting.
 
-### **Game-Based versus Training-Based Virtual Reality for Cognitive Rehabilitation in Mild Cognitive Impairment and Dementia: A Systematization of Design Paradigms, Outcomes, and Evaluation Rigor**    
-VRST 2026 | 32nd ACM Symposium on Virtual Reality Software and Technology (Accepted)
+### **[Game-Based versus Training-Based Virtual Reality for Cognitive Rehabilitation in Mild Cognitive Impairment and Dementia: A Systematization of Design Paradigms, Outcomes, and Evaluation Rigor](https://dl.acm.org/doi/10.1145/3822517.3848720)**
+VRST 2026 | 32nd ACM Symposium on Virtual Reality Software and Technology · [DOI: 10.1145/3822517.3848720](https://doi.org/10.1145/3822517.3848720)
 - Systematized research on game-based and training-based virtual reality for cognitive rehabilitation in mild cognitive impairment and dementia, comparing their design paradigms, reported outcomes, and evaluation rigor.
 
-### **PriBan: A Benchmark Dataset and Modeling Framework for Privacy Preservation in Bengali Texts**    
-ICCIT 2025 | 28th International Conference on Computer and Information Technology
+### **[PriBan: A Benchmark Dataset and Modeling Framework for Privacy Preservation in Bengali Texts](https://ieeexplore.ieee.org/document/11491511/)**
+ICCIT 2025 | 28th International Conference on Computer and Information Technology · [DOI: 10.1109/ICCIT68739.2025.11491511](https://doi.org/10.1109/ICCIT68739.2025.11491511)
 - Developed a benchmark dataset and framework to preserve user privacy during interactions with large language models, addressing the tendency of LLMs to inadvertently leak sensitive information, with a specific focus on the Bangla language.
 
 ## Thesis
