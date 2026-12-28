@@ -28,6 +28,7 @@ Alongside his academic pursuits, he has actively participated in various co-curr
 ## Updates
 
 ### 2026
+- **Fall 2026:** I completed my first semester as a Ph.D. student at Kennesaw State University with a **4.0 GPA**.
 - **Aug 31, 2026:** Paper published at the **IEEE 3rd COMPAS** conference titled ***"[Online Sequential Extreme Learning Machine with Forgetting Factor and PCA-based Initial Weight Initialization for Time Series Forecasting](https://ieeexplore.ieee.org/document/11834216/)"***. · [DOI: 10.1109/COMPAS72317.2026.11834216](https://doi.org/10.1109/COMPAS72317.2026.11834216)
 - **Aug 26, 2026:** Paper accepted at **VRST 2026** titled ***"[Game-Based versus Training-Based Virtual Reality for Cognitive Rehabilitation in Mild Cognitive Impairment and Dementia: A Systematization of Design Paradigms, Outcomes, and Evaluation Rigor](https://dl.acm.org/doi/10.1145/3822517.3848720)"***. · [DOI: 10.1145/3822517.3848720](https://doi.org/10.1145/3822517.3848720)
 - **Aug 17, 2026:** Joined the Ph.D. program in Computer Science at **Kennesaw State University (KSU)** as a Graduate Research Assistant (GRA).

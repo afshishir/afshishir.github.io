@@ -30,7 +30,7 @@ Bangladesh University
 
 **Kennesaw State University (KSU), Georgia, USA**  
 *Doctor of Philosophy (Ph.D.) in Computer Science*  
-August 2026 - Present
+August 2026 - Present | CGPA 4.0/4.0 (1st semester)
 
 **Khulna University of Engineering & Technology (KUET), Khulna, Bangladesh**  
 *Bachelor of Science in Electronics and Communication Engineering*  
